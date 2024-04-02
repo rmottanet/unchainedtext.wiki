@@ -1,8 +1,8 @@
 Welcome to the UnchainedText Wiki, your comprehensive guide to using our text extraction tool. UnchainedText offers multiple methods of execution to suit your needs:
 
-1. [Local Execution with Python](./Local-Execution-with-Python): Run UnchainedText locally using the source code. Follow the instructions provided to set up and execute the tool on your machine.
+1. [Local Execution with Docker](./Local-Execution-with-Docker): Utilize Docker image to run UnchainedText locally. With Docker, you can quickly and easily execute the tool within a containerized environment.
 
-2. [Local Execution with Docker](./Local-Execution-with-Docker): Utilize Docker image to run UnchainedText locally. With Docker, you can quickly and easily execute the tool within a containerized environment.
+2. [Local Execution with Python](./Local-Execution-with-Python): Run UnchainedText locally using the source code. Follow the instructions provided to set up and execute the tool on your machine.
 
 3. [PDF Conversion with GitHub Actions](./PDF-Conversion-with-GitHub-Actions): Take advantage of GitHub Actions to convert PDFs directly within your GitHub repository. Set up GitHub Actions to automatically convert PDFs whenever changes are made to your repository.
 
